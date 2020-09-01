@@ -17,8 +17,8 @@ Commit to the Github
 >다양한 삽질을 통해서 가능/불가능 코드를 깨닫기.
 
  
-``
-public class environmentSetting {
+
+``public class environmentSetting {
 	public static void main(String[] args) {
 		
 		System.out.println("개발 환경 연습");
