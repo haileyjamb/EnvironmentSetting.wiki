@@ -6,7 +6,7 @@ Commit to the Github
 
 * 1
  
- 자바 프로젝트
+  자바 프로젝트
 * 2
 
   src
@@ -15,6 +15,7 @@ Commit to the Github
   클래스 만들기
 
 >다양한 삽질을 통해서 가능/불가능 코드를 깨닫기.
+
  
 ``
 public class environmentSetting {
@@ -26,5 +27,4 @@ public class environmentSetting {
 		
 	}
 
-}
-``
+}``
