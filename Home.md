@@ -42,8 +42,7 @@ public class environmentSetting {
 
 } `
 
-`
-public class environmentSetting {
+` public class environmentSetting {
 
         public static void main(String[] args) {
 
@@ -52,5 +51,4 @@ public class environmentSetting {
 
         }
 
-}
-`
+} `
