@@ -18,7 +18,7 @@ Commit to the Github
 
  
 
-``public class environmentSetting {
+`public class environmentSetting {
 	public static void main(String[] args) {
 		
 		System.out.println("개발 환경 연습");
@@ -27,6 +27,6 @@ Commit to the Github
 		
 	}
 
-}``
+}`
 
 `하이`
